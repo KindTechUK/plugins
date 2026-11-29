@@ -4,10 +4,6 @@ Skills that bring UK charity know-how and UK open data into AI assistants, each 
 
 [Docs](plugins/uk-open-data/README.md) · [Questions and ideas](https://github.com/KindTechUK/uk-open-data/discussions) · [Contribute a skill](CONTRIBUTING.md)
 
-[Billy: Discussions is off on every Kindtech repo today. Turn it on in uk-open-data before this merges, or this link leads nowhere.]
-
-[Billy: add one screenshot here: the `local-need-evidence` skill answering in Claude Code, on an invented charity's figures, with a caption that says they are invented.]
-
 ## Try it
 
 In Claude Code:
