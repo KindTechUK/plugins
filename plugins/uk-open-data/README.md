@@ -9,10 +9,12 @@ The skills here work in two ways. Where the assistant can run commands, they use
 `uk-open-data` command on your own computer. In a chat app, they use the Kindtech
 connector, which takes totals only.
 
-What you can get today, 20 November 2026: the skills, from this repository. The command
-is not released yet and the connector is not open to the public yet, so for now a skill
-words a result you already hold, tells you which totals to bring, and gives no figure of
-its own. This paragraph changes when they open.
+What you can get today, 29 November 2026: the skills, from this repository, and the
+`uk-open-data` command, from PyPI as a pre-release. The postcode table is published too,
+so the command can look up postcodes on your own computer and send none out. The
+connector is not open to the public yet, so in a chat app a skill words a result you
+already hold, tells you which totals to bring, and gives no figure of its own. This
+paragraph changes when the connector opens.
 
 ## Install
 
