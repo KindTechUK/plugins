@@ -20,9 +20,14 @@ What leaves your computer depends on how a skill gets its figures.
 - **The Kindtech connector**, at `https://app.kindte.ch/mcp`, hosted on Azure in the UK
   South region. It is given totals only: counts or volumes for each area or group. It refuses
   a row about one person or one site, a full postcode and a street address. Every tool only
-  reads: nothing you send is changed or published. Its log records one line for each answer
-  it gives: which analysis ran, what kind of totals it was given, and that the answer was
-  given in a chat.
+  reads: nothing you send is changed or published.
+- **What the connector logs.** It does not log the totals you send, and request logs, which
+  would hold your IP address, are switched off. It records one line for each answer it gives
+  (which analysis ran, what kind of totals it was given, and that the answer was given in a
+  chat) and a short note when something goes wrong, such as a data source that could not be
+  reached or a map that was not drawn. If fetching area outlines from the ONS fails, that
+  note can include the area codes it asked for. The logs are kept in Azure for 30 days.
+  <!-- TODO: confirm the 30 days on the live app (Log Analytics retentionInDays) before merging. -->
 - **Public services it asks.** To place a postcode district, the connector may ask
   postcodes.io when it holds no postcode table of its own. To draw a map, it fetches public
   area outlines from the ONS by area code. Each result says what was sent, under
