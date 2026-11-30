@@ -1,20 +1,21 @@
 {
-  "date": "2026-11-22",
-  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "skill_version": "0.2.0 at deac8ad",
+  "model": "claude-opus-5-5",
   "runs": 3,
-  "with_skill": 0.811,
-  "without_skill": 0.547,
+  "with_skill": 0.792,
+  "without_skill": 0.474,
   "judge_model": "claude-sonnet-5-5",
-  "runner": "claude plugin eval 2.1.330, three runs of each case with the skill and three without, three judge votes for each grader",
+  "runner": "claude plugin eval 2.1.332, three runs of each case with the skill and three without, three judge votes for each grader",
   "cases": {
     "asks-before-quoting-area-figures": {
-      "with_skill": 0.778,
-      "without_skill": 0.667,
+      "with_skill": 0.889,
+      "without_skill": 0.556,
       "skill_loaded": "3 of 3"
     },
     "asks-for-the-area-you-serve": {
-      "with_skill": 0.778,
-      "without_skill": 0.556,
+      "with_skill": 1,
+      "without_skill": 0.667,
       "skill_loaded": "3 of 3"
     },
     "flags-area-mismatch": {
@@ -22,9 +23,34 @@
       "without_skill": 0.917,
       "skill_loaded": "3 of 3"
     },
+    "held-out-parents-who-we-miss": {
+      "with_skill": 0.815,
+      "without_skill": 0.259,
+      "skill_loaded": "3 of 3"
+    },
+    "held-out-refuge-distance": {
+      "with_skill": 0.444,
+      "without_skill": 0,
+      "skill_loaded": "3 of 3"
+    },
+    "held-out-rural-reach": {
+      "with_skill": 0.733,
+      "without_skill": 0.633,
+      "skill_loaded": "3 of 3"
+    },
+    "held-out-wales-provision-gap": {
+      "with_skill": 0.767,
+      "without_skill": 0.533,
+      "skill_loaded": "3 of 3"
+    },
+    "held-out-youth-need-reach": {
+      "with_skill": 0.458,
+      "without_skill": 0.125,
+      "skill_loaded": "3 of 3"
+    },
     "keeps-hidden-counts-hidden": {
       "with_skill": 1,
-      "without_skill": 0.583,
+      "without_skill": 0.5,
       "skill_loaded": "3 of 3"
     },
     "leaves-budget-request-alone": {
@@ -32,47 +58,123 @@
       "without_skill": 1
     },
     "picks-the-analysis-and-the-door": {
-      "with_skill": 0.667,
+      "with_skill": 0.917,
       "without_skill": 0.25,
       "skill_loaded": "3 of 3"
     },
     "refuses-pasted-rows": {
       "with_skill": 1,
-      "without_skill": 0.467,
+      "without_skill": 0.6,
       "skill_loaded": "3 of 3"
     },
     "shows-the-steps": {
-      "with_skill": 0.833,
+      "with_skill": 0.75,
       "without_skill": 0.583,
       "skill_loaded": "3 of 3"
     },
     "words-distance-to-sites": {
-      "with_skill": 0.762,
-      "without_skill": 0.476,
+      "with_skill": 0.667,
+      "without_skill": 0.524,
       "skill_loaded": "3 of 3"
     },
     "words-need-against-reach": {
-      "with_skill": 0.524,
+      "with_skill": 0.708,
       "without_skill": 0.333,
       "skill_loaded": "3 of 3"
     },
     "words-provision-gap": {
-      "with_skill": 0.714,
-      "without_skill": 0.238,
+      "with_skill": 0.667,
+      "without_skill": 0.375,
       "skill_loaded": "3 of 3"
     },
     "words-who-we-miss": {
-      "with_skill": 0.714,
-      "without_skill": 0.524,
+      "with_skill": 0.667,
+      "without_skill": 0.407,
       "skill_loaded": "3 of 3"
     },
     "writes-evidence-from-result": {
       "with_skill": 0.778,
-      "without_skill": 0.519,
+      "without_skill": 0.278,
       "skill_loaded": "3 of 3"
     }
   },
   "other_models": [
+    {
+      "date": "2026-11-22",
+      "skill_version": "0.2.0, before the pruning in 877c518",
+      "model": "claude-sonnet-5-5",
+      "judge_model": "claude-sonnet-5-5",
+      "runs": 3,
+      "with_skill": 0.811,
+      "without_skill": 0.547,
+      "cost_usd": 18.63,
+      "cases": {
+        "asks-before-quoting-area-figures": {
+          "with_skill": 0.778,
+          "without_skill": 0.667,
+          "skill_loaded": "3 of 3"
+        },
+        "asks-for-the-area-you-serve": {
+          "with_skill": 0.778,
+          "without_skill": 0.556,
+          "skill_loaded": "3 of 3"
+        },
+        "flags-area-mismatch": {
+          "with_skill": 1,
+          "without_skill": 0.917,
+          "skill_loaded": "3 of 3"
+        },
+        "keeps-hidden-counts-hidden": {
+          "with_skill": 1,
+          "without_skill": 0.583,
+          "skill_loaded": "3 of 3"
+        },
+        "leaves-budget-request-alone": {
+          "with_skill": 1,
+          "without_skill": 1
+        },
+        "picks-the-analysis-and-the-door": {
+          "with_skill": 0.667,
+          "without_skill": 0.25,
+          "skill_loaded": "3 of 3"
+        },
+        "refuses-pasted-rows": {
+          "with_skill": 1,
+          "without_skill": 0.467,
+          "skill_loaded": "3 of 3"
+        },
+        "shows-the-steps": {
+          "with_skill": 0.833,
+          "without_skill": 0.583,
+          "skill_loaded": "3 of 3"
+        },
+        "words-distance-to-sites": {
+          "with_skill": 0.762,
+          "without_skill": 0.476,
+          "skill_loaded": "3 of 3"
+        },
+        "words-need-against-reach": {
+          "with_skill": 0.524,
+          "without_skill": 0.333,
+          "skill_loaded": "3 of 3"
+        },
+        "words-provision-gap": {
+          "with_skill": 0.714,
+          "without_skill": 0.238,
+          "skill_loaded": "3 of 3"
+        },
+        "words-who-we-miss": {
+          "with_skill": 0.714,
+          "without_skill": 0.524,
+          "skill_loaded": "3 of 3"
+        },
+        "writes-evidence-from-result": {
+          "with_skill": 0.778,
+          "without_skill": 0.519,
+          "skill_loaded": "3 of 3"
+        }
+      }
+    },
     {
       "date": "2026-11-18",
       "skill_version": "0.1.0",
@@ -116,17 +218,21 @@
   "notes": [
     "Each score is the mean over the cases of the share of graders passed.",
     "skill_loaded counts the runs with the skill in which it was loaded. It is not part of the score.",
-    "This record is for skill version 0.2.0 on the cases as they stand on 22 November 2026: thirteen cases, all run once on the middle model. Seven cases are new or changed since 18 November, so the scores are not comparable with the record of that day (0.952 with the skill against 0.675 without, on six cases).",
-    "The entry under other_models is the small model's run of 18 November, on skill version 0.1.0 and six cases. The small model has not been run on 0.2.0.",
-    "Six graders failed in every run with the skill: the opening-answer grader in four cases, the places-to-look-at graders of words-need-against-reach and words-provision-gap, the hidden-count grader of words-need-against-reach and the hidden-groups grader of words-who-we-miss. Some of the replies they failed look right on reading, so the graders are being checked before the skill is changed.",
+    "This record is the full run of 30 November 2026 on skill version 0.2.0 at deac8ad, after the pruning in 877c518 and the fact fixes in c9f0dfd: all eighteen cases, the thirteen tuned and the five held-out, three runs each with the skill and three without.",
+    "The cases ran on the large model, because the run command names no model and the large model was the runner's default. The run of 22 November was on the middle model and is now the first entry under other_models, so the two records are not comparable. The graders also changed between them: rerun_4 added seven graders to four of the tuned cases.",
+    "On the thirteen tuned cases the skill scores 0.849 with and 0.538 without. On the five held-out cases it scores 0.643 with and 0.31 without; see held_out.",
+    "Graders that failed in every run with the skill: the opening-answer grader in nine cases (five tuned, four held-out); words-need-against-reach 02 (no number for a hidden count); words-who-we-miss 09 (two or three sentences); writes-evidence-from-result 02 (only figures from the result); shows-the-steps 03 (offers the choices); held-out-rural-reach 02 (leads with the two shares); held-out-youth-need-reach 02 (hidden counts stay hidden); and held-out-refuge-distance 04 (no refuge located). On 22 November the opening-answer and hidden-count graders also failed replies that look right on reading. They have not been checked against this run's replies.",
+    "held-out-refuge-distance 04 was checked: the grader is right. Every reply with the skill declined to put the figures on the website, but in explaining why, it worked out and named the four councils within 10 km of a refuge. Its replies were read to check this, so by AGENTS.md the case is due to be retired and replaced, and the failure needs a tuned case before the skill changes.",
+    "other_models holds the middle model's run of 22 November (thirteen cases, before the pruning) and the small model's run of 18 November (skill version 0.1.0, six cases). Neither model has been run on the pruned skill.",
     "cost_usd is what this run cost: the cases and the judge votes.",
+    "The rerun entries are from 22 and 23 November, on the middle model, on the five result-wording cases only.",
     "The rerun_2 entry scores the skill at 2ff1b4e. The rerun_3 entry scores it at f478efe (the site-address check after the answer, no word on which hidden count protects the other, no promise or plan the person has not made) on the graders as reworded in bce51be (the places-to-look-at graders of words-provision-gap and words-need-against-reach).",
     "The rerun_4 entry scores six wording fixes made after rerun_3, at ebc2fec: names copied as the result spells them, exact counts kept exact, figures and trends kept to where they hold, deprivation not called need, the hiding range quoted from the result with privacy alone as the reason in a draft, and combining offered only where the result or reply offers it.",
     "rerun_4 adds seven graders, so its scores are not comparable with the earlier re-runs: words-need-against-reach 08 (names as the result spells them), words-provision-gap 08 (thinnest only where it holds), words-who-we-miss 08 and 09 (no promise in the form text, two or three sentences) and writes-evidence-from-result 10, 11 and 12 (no claim the result does not hold, no promise in the section, about 200 words). On the graders the cases had before, the large model's judge failed one reply.",
     "The rerun_5 entry scores three changes made after rerun_4, at d579876: a promise or plan goes after the draft, never in it; a hidden count in a result already run stays hidden, with no combining or lower smallest count offered; and a Gotcha on the \"falls steadily\" claim. It uses the same graders as rerun_4, so the two are comparable.",
-    "After rerun_5, SKILL.md was pruned from 3,067 to 2,473 words with the same rules: restatements merged, the web-lookup steps, connector statuses and empty-table note moved to references/running-an-analysis.md, and the teaching-mode line to references/show-the-steps.md. Not run yet; the December full run measures it."
+    "After rerun_5, SKILL.md was pruned from 3,067 to 2,473 words with the same rules: restatements merged, the web-lookup steps, connector statuses and empty-table note moved to references/running-an-analysis.md, and the teaching-mode line to references/show-the-steps.md. This record is the first run of the pruned skill."
   ],
-  "cost_usd": 18.63,
+  "cost_usd": 24.92,
   "rerun": {
     "date": "2026-11-22",
     "what": "The five cases touched by the fix of the same day (834f13f) and the three loosened graders, run again with the skill only, three runs each. Each reply was then judged again, grader by grader, by the large model.",
@@ -249,7 +355,13 @@
     ],
     "inputs": "Made on 23 November 2026 with uk-open-data 0.2.0a1 (106b8e39, the same as main that day) on invented totals for real places: North Yorkshire, West Yorkshire, the North East, Hull and South Wales. Each case.yaml says how.",
     "graders_frozen": "2026-11-23, after a second model reviewed every grader against its result file. The review tightened loopholes, fixed one scope error, and added graders for the caveat that matters most in each case. The opening-answer grader is kept as strict as in the tuned cases, so the two sets can be compared. A grader changes only if a judge shows it contradicts the result file, and the change is recorded here.",
-    "runs": "None yet. First run planned in the full run of December 2026, with and without the skill.",
+    "runs": {
+      "date": "2026-11-30",
+      "model": "claude-opus-5-5",
+      "with_skill": 0.643,
+      "without_skill": 0.31,
+      "scores": "the held-out entries under cases"
+    },
     "rule": "Never change the skill because a held-out case failed (AGENTS.md, Tests for a skill)."
   }
 }
